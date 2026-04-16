@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import Layout from './components/Layout';
+import MainLayout from './components/MainLayout';
 import Dashboard from './components/Dashboard';
 import Planner from './components/Planner';
 import Health from './components/Health';
@@ -30,9 +30,9 @@ export default function App() {
   };
 
   return (
-    <Layout activeTab={activeTab} setActiveTab={setActiveTab}>
+    <MainLayout activeTab={activeTab} setActiveTab={setActiveTab}>
       {renderContent()}
-    </Layout>
+    </MainLayout>
   );
 }
 
